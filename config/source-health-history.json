@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T20:16:00.363Z",
+  "updatedAt": "2026-11-30T20:24:17.202Z",
   "policy": {
     "testKeywords": [
       "斗罗",
@@ -1321,9 +1321,9 @@
       }
     },
     "biquges123-web": {
-      "checks": 8,
+      "checks": 9,
       "userConfirmedWorking": false,
-      "lastCheckedAt": "2026-11-29T20:16:00.363Z",
+      "lastCheckedAt": "2026-11-30T20:24:17.202Z",
       "lastProbeStatus": "environment-inconclusive",
       "lastProbeResult": {
         "id": "biquges123-web",
@@ -1395,9 +1395,9 @@
       "sourceAvailabilityStatus": "requires-manual-verification"
     },
     "kuwo-novels": {
-      "checks": 8,
+      "checks": 9,
       "userConfirmedWorking": false,
-      "lastCheckedAt": "2026-11-29T20:16:00.363Z",
+      "lastCheckedAt": "2026-11-30T20:24:17.202Z",
       "lastProbeStatus": "search-or-catalog-only",
       "lastProbeResult": {
         "id": "kuwo-novels",
